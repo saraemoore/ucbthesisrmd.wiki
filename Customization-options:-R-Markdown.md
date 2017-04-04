@@ -5,7 +5,7 @@ output:
   ucbthesisrmd::ucbthesis:
 ```
 
-in the header of the main R Markdown document. That's because these fields are being utilized by `rmarkdown::pdf_document()` (via `ucbthesisrmd::ucbthesis()`) instead of being piped into template.tex like the top-level YAML fields. For example, to change `fig_width` (7 inches by default), `fig_height` (5 inches by default), `highlight` ("pygments" by default), or `citation_package` ("biblatex" by default), add these as subitems, like so:
+in the header of the main R Markdown document. That's because these fields are being utilized by `rmarkdown::pdf_document()` (via `ucbthesisrmd::ucbthesis()`) instead of being piped into template.tex like the top-level YAML fields. For example, to change `fig_width` (7 inches by default), `fig_height` (5 inches by default), `highlight` ("pygments" by default), and `citation_package` ("biblatex" by default), add these as subitems, like so:
 
 ```YAML
 output:
