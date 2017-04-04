@@ -1,4 +1,6 @@
-There are a few "special" YAML fields which must be nested under
+### How can I change R Markdown/knitr settings?
+
+There are some "special" YAML fields which, in order to be changed, must be nested under
 
 ```YAML
 output:
@@ -16,7 +18,7 @@ output:
     citation_package: natbib
 ```
 
-See `?ucbthesisrmd::ucbthesis` and `?rmarkdown::pdf_document` for more info on the available fields.
+See `?ucbthesisrmd::ucbthesis` and `?rmarkdown::pdf_document` for more information on the available fields.
 
 Note that any fields for R Markdown settings which are passed along to knitr (such as `fig_width`, `fig_height`, `fig_crop`, and `dev`) can still be overridden within the R Markdown documents themselves. Above, `fig_width: 6` and `fig_height: 4` serve as default settings. These parameters could be instead/also be set at the beginning of your main R Markdown document:
 
