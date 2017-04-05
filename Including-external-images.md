@@ -1,4 +1,4 @@
-### How can I include images saved as pdf/png/jpg/etc.?
+## How can I include images saved as pdf/png/jpg/etc.?
 
 If your figures are saved to file already and won't be generated on the fly via R code, you can add them and control their formatting via either Markdown or LaTeX. Markdown example:
 
