@@ -1,4 +1,4 @@
-### How can I change R Markdown/knitr settings?
+## How can I change R Markdown/knitr settings?
 
 There are some "special" YAML fields which, in order to be changed, must be nested under
 
