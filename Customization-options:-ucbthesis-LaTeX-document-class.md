@@ -1,6 +1,6 @@
-1. [How can I use this template for a MA thesis?](how-can-i-use-this-template-for-a-ma-thesis)
-2. [How do I remove the approval page?](how-do-i-remove-the-approval-page)
-3. [How do I change other elements of the ucbthesis template?](how-do-i-change-other-elements-of-the-ucbthesis-template)
+1. [How can I use this template for a MA thesis?](#how-can-i-use-this-template-for-a-ma-thesis)
+2. [How do I remove the approval page?](#how-do-i-remove-the-approval-page)
+3. [How do I change other elements of the ucbthesis template?](#how-do-i-change-other-elements-of-the-ucbthesis-template)
 
 ## How can I use this template for a MA thesis?
 
