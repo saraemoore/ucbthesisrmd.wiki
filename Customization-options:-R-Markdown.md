@@ -7,7 +7,7 @@ output:
   ucbthesisrmd::ucbthesis:
 ```
 
-in the header of the main R Markdown document. That's because these fields are being utilized by `rmarkdown::pdf_document()` (via `ucbthesisrmd::ucbthesis()`) instead of being piped into template.tex like the top-level YAML fields. For example, to change `fig_width` (7 inches by default), `fig_height` (5 inches by default), `highlight` ("pygments" by default), and `citation_package` ("biblatex" by default), add these as subitems, like so:
+in the header of the main R Markdown document. That's because these fields are being utilized by `rmarkdown::pdf_document()` (via `ucbthesisrmd::ucbthesis()`) instead of being piped into template.tex like the top-level YAML fields. For example, to change `fig_width` (7 inches by default), `fig_height` (5 inches by default), `highlight` ("pygments" by default), `citation_package` ("biblatex" by default), and `keep_tex` (`false` by default), add these as subitems, like so:
 
 ```YAML
 output:
@@ -16,11 +16,12 @@ output:
     fig_height: 4
     highlight: default
     citation_package: natbib
+    keep_tex: true
 ```
 
 See `?ucbthesisrmd::ucbthesis` and `?rmarkdown::pdf_document` for more information on the available fields.
 
-All other (available) fields can be set at the top level of the YAML header of the main document, with the exception of `latex_engine`. This field is set to `xelatex` in the R Markdown format `ucbthesisrmd::ucbthesis` and cannot be changed. If this causes a problem for you, [report it as an issue](https://github.com/saraemoore/ucbthesisrmd/issues) and we can discuss.
+Other (available) fields can be set at the top level of the YAML header of the main document, with the exception of `latex_engine`. This field is set to `xelatex` in the R Markdown format `ucbthesisrmd::ucbthesis` and cannot be changed. If this causes a problem for you, [report it as an issue](https://github.com/saraemoore/ucbthesisrmd/issues) and we can discuss.
 
 Note that any fields for R Markdown settings which are passed along to knitr (such as `fig_width`, `fig_height`, `fig_crop`, and `dev`) can still be overridden within the R Markdown documents themselves. Above, `fig_width: 6` and `fig_height: 4` serve as default settings. These parameters could be instead/also be set at the beginning of your main R Markdown document:
 
